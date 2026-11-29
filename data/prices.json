@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T02:27:30.020Z",
+  "lastUpdated": "2026-11-29T01:00:26.382Z",
   "generatedBy": "scripts/fetch-grocery-prices.mjs",
   "items": [
     {
@@ -16,10 +16,10 @@
         "coles": {
           "status": "ok",
           "productName": "Full Cream Milk",
-          "price": 3.4,
+          "price": 7.3,
           "wasPrice": null,
           "onSale": false,
-          "unitPrice": "$1.70/ 1L"
+          "unitPrice": "$3.65/ 1L"
         },
         "aldi": {
           "status": "manual-not-set"
@@ -27,10 +27,10 @@
       },
       "cheapest": {
         "store": "coles",
-        "price": 3.4
+        "price": 7.3
       },
       "onSaleAnywhere": false,
-      "belowTarget": true
+      "belowTarget": false
     },
     {
       "id": "eggs-free-range-12",
@@ -45,11 +45,11 @@
         },
         "coles": {
           "status": "ok",
-          "productName": "Eggs For Everyone Free Range 12 Pack",
-          "price": 7.75,
-          "wasPrice": null,
-          "onSale": false,
-          "unitPrice": "$1.11/ 100g"
+          "productName": "Free Range Eggs 12 Pack",
+          "price": 5.7,
+          "wasPrice": 6.7,
+          "onSale": true,
+          "unitPrice": "$0.81/ 100g"
         },
         "aldi": {
           "status": "manual-not-set"
@@ -57,10 +57,10 @@
       },
       "cheapest": {
         "store": "coles",
-        "price": 7.75
+        "price": 5.7
       },
-      "onSaleAnywhere": false,
-      "belowTarget": false
+      "onSaleAnywhere": true,
+      "belowTarget": true
     },
     {
       "id": "bread-wholemeal-700g",
