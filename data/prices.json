@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T01:43:13.336Z",
+  "lastUpdated": "2026-12-08T06:38:06.732Z",
   "generatedBy": "scripts/fetch-grocery-prices.mjs",
   "items": [
     {
@@ -10,8 +10,8 @@
       "targetPrice": 3.5,
       "prices": {
         "woolworths": {
-          "status": "blocked",
-          "error": "HTTP 403"
+          "status": "error",
+          "error": "Unexpected token '<', \"<HTML><HEA\"... is not valid JSON"
         },
         "coles": {
           "status": "ok",
@@ -40,8 +40,8 @@
       "targetPrice": 6,
       "prices": {
         "woolworths": {
-          "status": "blocked",
-          "error": "HTTP 403"
+          "status": "error",
+          "error": "Unexpected token '<', \"<HTML><HEA\"... is not valid JSON"
         },
         "coles": {
           "status": "ok",
@@ -70,8 +70,8 @@
       "targetPrice": 3,
       "prices": {
         "woolworths": {
-          "status": "blocked",
-          "error": "HTTP 403"
+          "status": "error",
+          "error": "Unexpected token '<', \"<HTML><HEA\"... is not valid JSON"
         },
         "coles": {
           "status": "blocked",
@@ -93,8 +93,8 @@
       "targetPrice": 3.5,
       "prices": {
         "woolworths": {
-          "status": "blocked",
-          "error": "HTTP 403"
+          "status": "error",
+          "error": "Unexpected token '<', \"<HTML><HEA\"... is not valid JSON"
         },
         "coles": {
           "status": "blocked",
@@ -116,8 +116,8 @@
       "targetPrice": 10,
       "prices": {
         "woolworths": {
-          "status": "blocked",
-          "error": "HTTP 403"
+          "status": "error",
+          "error": "Unexpected token '<', \"<HTML><HEA\"... is not valid JSON"
         },
         "coles": {
           "status": "blocked",
@@ -139,8 +139,8 @@
       "targetPrice": 6.5,
       "prices": {
         "woolworths": {
-          "status": "blocked",
-          "error": "HTTP 403"
+          "status": "error",
+          "error": "Unexpected token '<', \"<HTML><HEA\"... is not valid JSON"
         },
         "coles": {
           "status": "blocked",
