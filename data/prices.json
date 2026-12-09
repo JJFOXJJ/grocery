@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T06:38:06.732Z",
+  "lastUpdated": "2026-12-09T04:31:11.110Z",
   "generatedBy": "scripts/fetch-grocery-prices.mjs",
   "items": [
     {
@@ -11,26 +11,19 @@
       "prices": {
         "woolworths": {
           "status": "error",
-          "error": "Unexpected token '<', \"<HTML><HEA\"... is not valid JSON"
+          "error": "HTTP 503"
         },
         "coles": {
-          "status": "ok",
-          "productName": "Full Cream Milk",
-          "price": 3.4,
-          "wasPrice": null,
-          "onSale": false,
-          "unitPrice": "$1.70/ 1L"
+          "status": "blocked",
+          "error": "no __NEXT_DATA__ payload (likely bot-challenge page)"
         },
         "aldi": {
           "status": "manual-not-set"
         }
       },
-      "cheapest": {
-        "store": "coles",
-        "price": 3.4
-      },
+      "cheapest": null,
       "onSaleAnywhere": false,
-      "belowTarget": true
+      "belowTarget": false
     },
     {
       "id": "eggs-free-range-12",
@@ -41,25 +34,18 @@
       "prices": {
         "woolworths": {
           "status": "error",
-          "error": "Unexpected token '<', \"<HTML><HEA\"... is not valid JSON"
+          "error": "HTTP 503"
         },
         "coles": {
-          "status": "ok",
-          "productName": "Free Range Eggs 12 Pack",
-          "price": 6.65,
-          "wasPrice": 7.4,
-          "onSale": true,
-          "unitPrice": "$0.95/ 100g"
+          "status": "blocked",
+          "error": "no __NEXT_DATA__ payload (likely bot-challenge page)"
         },
         "aldi": {
           "status": "manual-not-set"
         }
       },
-      "cheapest": {
-        "store": "coles",
-        "price": 6.65
-      },
-      "onSaleAnywhere": true,
+      "cheapest": null,
+      "onSaleAnywhere": false,
       "belowTarget": false
     },
     {
@@ -71,7 +57,7 @@
       "prices": {
         "woolworths": {
           "status": "error",
-          "error": "Unexpected token '<', \"<HTML><HEA\"... is not valid JSON"
+          "error": "HTTP 503"
         },
         "coles": {
           "status": "blocked",
@@ -94,7 +80,7 @@
       "prices": {
         "woolworths": {
           "status": "error",
-          "error": "Unexpected token '<', \"<HTML><HEA\"... is not valid JSON"
+          "error": "HTTP 503"
         },
         "coles": {
           "status": "blocked",
@@ -117,7 +103,7 @@
       "prices": {
         "woolworths": {
           "status": "error",
-          "error": "Unexpected token '<', \"<HTML><HEA\"... is not valid JSON"
+          "error": "HTTP 503"
         },
         "coles": {
           "status": "blocked",
@@ -140,7 +126,7 @@
       "prices": {
         "woolworths": {
           "status": "error",
-          "error": "Unexpected token '<', \"<HTML><HEA\"... is not valid JSON"
+          "error": "HTTP 503"
         },
         "coles": {
           "status": "blocked",
