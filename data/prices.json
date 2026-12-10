@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T04:31:11.110Z",
+  "lastUpdated": "2026-12-10T08:42:06.812Z",
   "generatedBy": "scripts/fetch-grocery-prices.mjs",
   "items": [
     {
@@ -10,12 +10,12 @@
       "targetPrice": 3.5,
       "prices": {
         "woolworths": {
-          "status": "error",
-          "error": "HTTP 503"
+          "status": "blocked",
+          "error": "HTTP 403"
         },
         "coles": {
           "status": "blocked",
-          "error": "no __NEXT_DATA__ payload (likely bot-challenge page)"
+          "error": "HTTP 403"
         },
         "aldi": {
           "status": "manual-not-set"
@@ -33,12 +33,12 @@
       "targetPrice": 6,
       "prices": {
         "woolworths": {
-          "status": "error",
-          "error": "HTTP 503"
+          "status": "blocked",
+          "error": "HTTP 403"
         },
         "coles": {
           "status": "blocked",
-          "error": "no __NEXT_DATA__ payload (likely bot-challenge page)"
+          "error": "HTTP 403"
         },
         "aldi": {
           "status": "manual-not-set"
@@ -56,12 +56,12 @@
       "targetPrice": 3,
       "prices": {
         "woolworths": {
-          "status": "error",
-          "error": "HTTP 503"
+          "status": "blocked",
+          "error": "HTTP 403"
         },
         "coles": {
           "status": "blocked",
-          "error": "no __NEXT_DATA__ payload (likely bot-challenge page)"
+          "error": "HTTP 403"
         },
         "aldi": {
           "status": "manual-not-set"
@@ -79,12 +79,12 @@
       "targetPrice": 3.5,
       "prices": {
         "woolworths": {
-          "status": "error",
-          "error": "HTTP 503"
+          "status": "blocked",
+          "error": "HTTP 403"
         },
         "coles": {
           "status": "blocked",
-          "error": "no __NEXT_DATA__ payload (likely bot-challenge page)"
+          "error": "HTTP 403"
         },
         "aldi": {
           "status": "manual-not-set"
@@ -102,12 +102,12 @@
       "targetPrice": 10,
       "prices": {
         "woolworths": {
-          "status": "error",
-          "error": "HTTP 503"
+          "status": "blocked",
+          "error": "HTTP 403"
         },
         "coles": {
           "status": "blocked",
-          "error": "no __NEXT_DATA__ payload (likely bot-challenge page)"
+          "error": "HTTP 403"
         },
         "aldi": {
           "status": "manual-not-set"
@@ -125,12 +125,12 @@
       "targetPrice": 6.5,
       "prices": {
         "woolworths": {
-          "status": "error",
-          "error": "HTTP 503"
+          "status": "blocked",
+          "error": "HTTP 403"
         },
         "coles": {
           "status": "blocked",
-          "error": "no __NEXT_DATA__ payload (likely bot-challenge page)"
+          "error": "HTTP 403"
         },
         "aldi": {
           "status": "manual-not-set"
